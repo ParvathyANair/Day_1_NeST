@@ -1,0 +1,89 @@
+header{
+    background-color:brown;
+    text-align: center;
+    color: white;
+    border-radius: 20px;
+}
+#first{
+    background-color:bisque;
+    border-radius:20px;
+    padding: 20px;
+    height: 100px;
+    width: 1500px;
+}
+#second{
+    background-color:bisque;
+    border-radius: 20px;
+    padding:20px;
+    height:100px;
+    width:1500px;
+}
+#third{
+    background-color:bisque;
+    border-radius: 20px;
+    padding:20px;
+    height:100px;
+    width:1500px;
+}
+#fourth{
+    background-color:bisque;
+    border-radius: 20px;
+    padding:20px;
+    height:120px;
+    width:1500px;
+}
+#fifth{
+    background-color: bisque;
+    border-radius: 20px;
+    padding:20px;
+    height:120px;
+    width:1500px;
+}
+#sixth{
+    text-align: center;
+    background-color: bisque;
+    padding: 15px;
+    border-radius:20px
+}
+
+
+
+header {
+    background-color: brown;
+    text-align: center;
+    color: white;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+
+#first, #second, #third, #fourth, #fifth,#sixth {
+    background-color:black;   
+    color: beige;              
+    border-radius: 20px;
+    padding: 20px;
+    width: 1500px;               
+    margin: 20px auto;       
+}
+#sixth {
+    text-align: center;
+    background-color: black;
+    padding: 15px;
+}
+
+#sixth a {
+    color: beige;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 20px;
+}
+
+
+#sixth a:hover {
+    color: rgb(28, 28, 12);
+    
+}
+#image{
+    text-align: center;
+}  
+
